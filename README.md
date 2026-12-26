@@ -101,10 +101,5 @@ python manage.py test
 测试覆盖：游客可读、404、游客跳转登录、作者编辑更新同一篇、非作者 403、新增自动设置 owner。
 
 
-git init
-git add .
-git commit -m "Django personal blog project 3"
-git branch -M main
-git remote add origin <https://github.com/repos>
-git push -u origin main
+
 
