@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}403 拒绝访问{% endblock %}
+
+{% block content %}
+<div class="form-card">
+  <h1>403 · 拒绝访问</h1>
+  <p class="hint">你没有权限编辑这篇文章。只有文章作者本人可以修改自己的文章。</p>
+  <a class="btn" href="{% url 'blogs:home' %}">返回首页</a>
+</div>
+{% endblock %}

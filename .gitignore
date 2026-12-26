@@ -1,0 +1,23 @@
+# Python / Django local files
+.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+staticfiles/
+.env
+
+# Report materials and personal notes (submit separately)
+report.tex
+项目复习重点.md
+*.pdf
+figs/
+*.zip
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary local checks
+.tmp-*/

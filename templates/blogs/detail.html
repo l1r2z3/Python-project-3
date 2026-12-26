@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }}{% endblock %}
+
+{% block content %}
+<article class="post-detail">
+  <a class="back-link" href="{% url 'blogs:home' %}">← 返回首页</a>
+  <div class="post-meta">{{ post.date_added|date:"Y-m-d H:i" }} · 作者：{{ post.owner.username }}</div>
+  <h1>{{ post.title }}</h1>
+  <div class="post-body">{{ post.text|linebreaks }}</div>
+
+  <div class="post-actions">
+    {% if user == post.owner %}
+      <a class="btn btn-primary" href="{% url 'blogs:edit' pk=post.pk %}">编辑这篇文章</a>
+    {% endif %}
+    <a class="btn" href="{% url 'blogs:home' %}">返回列表</a>
+  </div>
+</article>
+{% endblock %}
